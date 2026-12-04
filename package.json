@@ -1,0 +1,9 @@
+{
+  "name": "discord-webhook-api",
+  "version": "1.0.0",
+  "description": "API Endpoint untuk meneruskan pesan ke Discord Webhook",
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
